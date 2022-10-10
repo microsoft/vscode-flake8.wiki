@@ -7,6 +7,7 @@ You will need the following tools and packages:
 
 # Getting the project ready
 
+1. Create a fork of this repo and clone it locally.
 1. Create virtual environment, activate it, and install packages:
     1. `python -m venv .venv`, select this environment after creation. In VS Code you can use the command `Python: Create Environment` from the command pallet.
     1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
